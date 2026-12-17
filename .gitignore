@@ -1,0 +1,7 @@
+data/
+video/
+FORM.md
+__pycache__/
+*.pyc
+results/traces/
+.venv/

@@ -1,0 +1,11 @@
+rotorpy==3.0.0
+numpy
+scipy
+pandas
+scikit-learn
+lightgbm
+matplotlib
+imageio
+tabpfn>=10
+tabpfn-client==0.11.2
+tabulate
